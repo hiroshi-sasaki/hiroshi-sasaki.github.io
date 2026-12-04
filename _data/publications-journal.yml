@@ -1,24 +1,24 @@
 - title: "Exploiting Decompression Latency for Covert Channels in Inter-Line-Compressed LLCs."
   authors: "David K. Oh, *Hiroshi Sasaki*."
-  venue: "IEEE Computer Architecture Letters (CAL)"
-  pages: "xx--xx"
+  venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 2"
+  pages: "399--402"
   month:
-  year: "2026 (accepted for publication)"
+  year: "2026 (published in September 2026)"
   misc:
 
 - title: "Improving Indirect Branch Prediction in Interpreters via Hardware/Software Co-Design."
   authors: "Linfeng Zheng, *Hiroshi Sasaki*."
-  venue: "IEEE Computer Architecture Letters (CAL)"
-  pages: "xx--xx"
+  venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 2"
+  pages: "419--422"
   month:
-  year: "2026 (accepted for publication)"
+  year: "2026 (published in September 2026)"
   misc:
 
 - title: "Hardware-Accelerated Parallel Wrong-Path Execution for Spectre Gadget Detection."
   authors: "Fangzheng Lin, Zeyu Gao, Yanru Lin, Yangyu Chen, *Hiroshi Sasaki*."
   venue: "IEEE Computer Architecture Letters (CAL), Vol.25, Issue 1"
   pages: "239--242"
-  month: June
+  month: Jan--Jun
   year: "2026 (published in June 2026)"
   misc:
 
@@ -33,15 +33,15 @@
   authors: "Teruo Tanimoto, Takatsugu Ono, Koji Inoue, *Hiroshi Sasaki*."
   venue: "IEEE Computer Architecture Letters (CAL), Vol.16, Issue 2"
   pages: "111--114"
-  month: Jul-Dec
-  year: "2017 (published in Mar 2017)"
+  month: Jul--Dec
+  year: "2017 (published in March 2017)"
   misc:
 
 - title: "Heavy Tails in Program Structure."
   authors: "*Hiroshi Sasaki*, Fang-Hsiang Su, Teruo Tanimoto, Simha Sethumadhavan."
   venue: "IEEE Computer Architecture Letters (CAL), Vol.16, Issue 1"
   pages: "34--37"
-  month: Jan-Jun
+  month: Jan--Jun
   year: "2017 (published in May 2016)"
   misc:
 
@@ -49,7 +49,7 @@
   authors: "*Hiroshi Sasaki*, Alper Buyuktosunoglu, Augusto Vega, Pradip Bose."
   venue: "IEEE Computer Architecture Letters (CAL), Vol.16, Issue 1"
   pages: "60--63"
-  month: Jan-Jun
+  month: Jan--Jun
   year: "2017 (published in May 2016)"
   misc:
 
