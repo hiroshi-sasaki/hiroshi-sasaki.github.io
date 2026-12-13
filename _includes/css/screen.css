@@ -323,6 +323,7 @@ nav h1, nav h2 {
 #photo {
   float: right;
   width: 80%;
+  height: auto;
 }
 
 .clear {
