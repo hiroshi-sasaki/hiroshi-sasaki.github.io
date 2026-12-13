@@ -429,3 +429,37 @@ div.posts {
   font-size: 14px;
   margin-bottom: 10px;
 }
+
+/* Tables on the bio page (略歴): `{: .cv}` after a Markdown table */
+table.cv {
+  margin: 14px 0 21px 18px;
+  line-height: 18px;
+}
+
+table.cv td:first-child {
+  white-space: nowrap;
+}
+
+/* Bio page: 研究代表者 / 研究分担者 group labels above the grants tables */
+h4.cv-sub {
+  font-size: 13px;
+  line-height: 18px;
+  color: #444;
+  margin: 14px 0 0 18px;
+  padding-bottom: 3px;
+  border-bottom: 1px dotted #ddd;
+}
+
+h4.cv-sub + table.cv {
+  margin-top: 6px;
+}
+
+table.cv:has(+ h4.cv-sub) {
+  margin-bottom: 0;
+}
+
+/* Grant titles: start under the years column so they can be full size */
+table.cv .cv-note {
+  display: block;
+  margin-left: -84px;
+}

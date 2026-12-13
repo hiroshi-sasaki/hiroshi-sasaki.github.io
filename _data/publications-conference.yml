@@ -1,9 +1,9 @@
 - title: "Lightweight and Tunable Soft Error Resilience for Protecting Caches and Memory against 2-Bit Errors."
   authors: "Shao-Yu Huang, Jungi Jeong, *Hiroshi Sasaki*, Changhee Jung."
-  venue: "In Proceedings of the 47th IEEE Symposium on Real-Time Systems (RTSS)"
+  venue: "In Proceedings of the 47th IEEE Real-Time Systems Symposium (RTSS)"
   month: Dec.
-  year: 2026 (to appear)
-  rate:
+  year: 2026
+  rate: "48/350=13.7%"
 
 - title: "Teapot: Efficiently Uncovering Spectre Gadgets in COTS Binaries."
   authors: "Fangzheng Lin, Zhongfa Wang, *Hiroshi Sasaki*."
